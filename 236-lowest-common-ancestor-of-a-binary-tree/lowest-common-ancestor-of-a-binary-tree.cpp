@@ -19,6 +19,5 @@ public:
         if(leftLCA && rightLCA)return root;
         else if(!rightLCA)return leftLCA;
         else return rightLCA;
-
     }
 };
