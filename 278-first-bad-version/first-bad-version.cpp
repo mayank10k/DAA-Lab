@@ -5,9 +5,9 @@ class Solution {
 public:
     int firstBadVersion(int n) {
         int st=1,end=n;
-        int mid=0;
+
         while(st<=end){
-            mid=st+(end-st)/2;
+            int mid=st+(end-st)/2;
             if(isBadVersion(mid)){
                 end=mid-1;
             }else{
